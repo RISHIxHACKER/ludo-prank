@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">Ludo</string>
+
+    <!-- Splash & Home -->
+    <string name="splash_tagline">Classic Board Game</string>
+    <string name="home_play_with_friends">Play With Friends</string>
+    <string name="home_play_subtitle">Offline • Pass &amp; Play</string>
+    <string name="home_resume_game">Resume Game</string>
+    <string name="home_how_to_play">How to Play</string>
+    <string name="home_settings">Settings</string>
+    <string name="home_sound_on">Sound On</string>
+    <string name="home_sound_off">Sound Off</string>
+    <string name="cd_sound_toggle">Toggle sound effects</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_dice">Roll dice</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_rules">How to play</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_sound_label">Sound Effects</string>
+    <string name="settings_sound_desc">Dice rattle, token hops, captures, and win fanfare</string>
+    <string name="settings_vibration_label">Vibration</string>
+    <string name="settings_vibration_desc">Subtle haptic feedback on rolls and captures</string>
+    <string name="settings_done">Done</string>
+
+    <!-- How To Play -->
+    <string name="rules_title">How to Play</string>
+    <string name="rules_section_goal_title">Goal</string>
+    <string name="rules_section_goal_body">Race all 4 of your colored tokens clockwise around the 52-cell board, up your colored home column, and into the center home triangle.</string>
+    <string name="rules_section_start_title">Leaving the Yard</string>
+    <string name="rules_section_start_body">Roll a 6 to move a token out of your corner yard onto your colored starting cell.</string>
+    <string name="rules_section_turns_title">Bonus Turns &amp; Three 6s</string>
+    <string name="rules_section_turns_body">Earn a bonus roll whenever you roll a 6, capture an opponent, or bring a token home. Rolling three 6s in a row forfeits the turn with no move.</string>
+    <string name="rules_section_capture_title">Captures &amp; Safe Cells</string>
+    <string name="rules_section_capture_body">Landing on an opponent token sends it back to its yard. Colored starting cells and star cells are safe — tokens on them cannot be captured.</string>
+    <string name="rules_section_finish_title">Exact Roll to Win</string>
+    <string name="rules_section_finish_body">You need an exact roll to enter the center home triangle. In 3- and 4-player games, play continues until 1st, 2nd, and 3rd places are decided.</string>
+
+    <!-- Player Selection -->
+    <string name="select_players_title">Choose Players</string>
+    <string name="select_players_count_label">How many players?</string>
+    <string name="players_2">2 Players</string>
+    <string name="players_3">3 Players</string>
+    <string name="players_4">4 Players</string>
+    <string name="player_names_label">Player Names</string>
+    <string name="player_name_hint">Enter name</string>
+    <string name="start_game">Start Game</string>
+
+    <!-- Colors -->
+    <string name="color_red">Red</string>
+    <string name="color_green">Green</string>
+    <string name="color_yellow">Yellow</string>
+    <string name="color_blue">Blue</string>
+
+    <!-- Game Status -->
+    <string name="your_turn_label">Your turn</string>
+    <string name="rank_1st">1st</string>
+    <string name="rank_2nd">2nd</string>
+    <string name="rank_3rd">3rd</string>
+    <string name="rank_4th">4th</string>
+    <string name="turn_roll_prompt">%1$s — Tap dice to roll</string>
+    <string name="turn_move_prompt">%1$s rolled %2$d — Tap a token</string>
+    <string name="turn_no_moves">%1$s rolled %2$d — No legal moves</string>
+    <string name="turn_three_sixes">%1$s rolled three 6s — Turn ended</string>
+    <string name="turn_extra_six">Rolled 6! Bonus turn</string>
+    <string name="turn_captured">Captured! Bonus turn</string>
+    <string name="turn_home_reached">Token home! Bonus turn</string>
+    <string name="home_count_format">%1$d/4</string>
+
+    <!-- Pause & Exit Dialogs -->
+    <string name="pause_title">Game Paused</string>
+    <string name="pause_resume">Resume</string>
+    <string name="pause_restart">Restart</string>
+    <string name="pause_exit">Exit to Menu</string>
+    <string name="pause_sound">Sound Effects</string>
+    <string name="pause_vibration">Vibration</string>
+    <string name="exit_confirm_title">Exit game?</string>
+    <string name="exit_confirm_message">Your current progress is saved so you can resume anytime from the Home menu.</string>
+    <string name="exit_confirm_stay">Keep Playing</string>
+    <string name="exit_confirm_leave">Exit</string>
+
+    <!-- Winner Screen -->
+    <string name="winner_banner">MATCH COMPLETE!</string>
+    <string name="winner_congrats">%1$s takes 1st place!</string>
+    <string name="winner_play_again">Play Again</string>
+    <string name="winner_home">Home</string>
+
+    <!-- Hidden Remote Screen -->
+    <string name="remote_title">Remote</string>
+    <string name="remote_connect">Connect</string>
+    <string name="remote_disconnect">Disconnect</string>
+    <string name="remote_normal">Normal</string>
+    <string name="remote_status_disconnected">Not connected</string>
+    <string name="remote_status_connecting">Connecting to %1$s…</string>
+    <string name="remote_status_connected">Connected: %1$s</string>
+    <string name="remote_turn_waiting">Waiting for turn…</string>
+    <string name="remote_turn_banner">%1$s TURN</string>
+    <string name="remote_pick_device">Select Paired Device</string>
+    <string name="remote_no_paired_devices">No paired Bluetooth devices found. Pair both phones in Android Bluetooth Settings first.</string>
+    <string name="remote_error_bt_unsupported">Bluetooth is not supported on this device.</string>
+    <string name="remote_error_bt_off">Bluetooth is turned off. Please enable Bluetooth in system settings.</string>
+    <string name="remote_error_permission_denied">Bluetooth permission is required to list paired devices and connect.</string>
+    <string name="remote_error_connection_failed">Connection failed. Make sure a game is open on the other phone.</string>
+    <string name="remote_error_connection_lost">Connection lost.</string>
+    <string name="remote_grant_permission">Grant Permission</string>
+    <string name="remote_last_ack">Sent: %1$s</string>
+</resources>

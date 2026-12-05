@@ -1,0 +1,25 @@
+# Ludo Offline
+
+A fully offline Ludo clone for Android, made with Kotlin and Jetpack Compose.
+Play with friends on one phone. No internet, no ads, no login.
+
+## Features
+- 2, 3 or 4 players on the same device
+- Classic Ludo rules: 6 to leave the yard, captures, safe cells, exact roll to finish
+- Smooth dice and token animations with sound
+- Pause, resume and saved game
+- Hidden dice trick for prank fun with friends (private project)
+- Bluetooth remote mode using a second phone
+
+## Tech
+- Kotlin, Jetpack Compose, MVVM
+- Bluetooth Classic (RFCOMM) for the remote
+- Min SDK 24
+
+## Run
+1. Open the project in Android Studio.
+2. Let Gradle sync.
+3. Run on a phone or emulator (use the release build for the smoothest performance).
+
+## Note
+Personal project for fun with friends. Not published anywhere.
